@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<!-- ============================================
+     PÁGINA DE GRACIAS - gracias.html
+     Se muestra después de que el usuario envía el formulario
+     Incluye mensaje de agradecimiento y encuesta de compromiso en la misma sección
+     ============================================ -->
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>¡Gracias! - NutriVida</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <!-- ============================================
+       HEADER (versión simplificada)
+       ============================================ -->
+  <header class="header header--alt">
+    <nav class="nav">
+      <a href="./index.html" class="nav__logo">NutriVida</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============================================
+         SECCIÓN DE AGRADECIMIENTO Y ENCUESTA
+         - Imagen decorativa de celebración/éxito
+         ============================================ -->
+    <section class="thank-you">
+      <div class="thank-you__image"></div>
+      <div class="thank-you__overlay"></div>
+      <div class="thank-you__content">
+        <div class="thank-you__icon">✅</div>
+        <h1>¡Gracias por registrarte!</h1>
+        <p>Hemos recibido tu información correctamente. Pronto nos pondremos en contacto contigo para agendar tu primera consulta gratuita.</p>
+        
+        <div class="survey-intro">
+          <h2>¿Qué tan comprometido estás con tu transformación?</h2>
+          <p>Responder estas preguntas nos ayuda a entender tus objetivos y a medir tu nivel de compromiso con el programa. Esto nos permitirá personalizar tu experiencia y asegurar que alcances los resultados que buscas.</p>
+        </div>
+
+        <div class="survey-container" id="surveyContainer">
+          <!-- ENCUESTA EMBED AQUÍ -->
+          <p class="survey-placeholder"><iframe src="https://link.growthpartnersystem.com/widget/survey/rmLPIrds880LD2sWQBOA" style="border:none;width:100%;" scrolling="no" id="rmLPIrds880LD2sWQBOA" title="survey"></iframe>
+<script src="https://link.growthpartnersystem.com/js/form_embed.js"></script></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================
+       FOOTER / PIE DE PÁGINA
+       ============================================ -->
+  <footer class="footer">
+    <div class="footer__content">
+      <p>&copy; 2026 NutriVida. Todos los derechos reservados.</p>
+      <p>Contacto: info@nutrivida.com | +1 234 567 890</p>
+    </div>
+  </footer>
+
+  <script src="./js/script.js"></script>
+</body>
+</html>
